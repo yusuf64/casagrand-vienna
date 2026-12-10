@@ -1,0 +1,108 @@
+@import "tailwindcss";
+
+:root {
+  --accent: #a87522;
+  --accent-hover: #8f6420;
+  --secondary-1: #24473c;
+  --cream-1: #faf7f1;
+  --cream-2: #f4efe3;
+}
+
+@theme inline {
+  --font-sans: var(--font-sans), system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #18181b;
+  background: #fff;
+}
+
+.font-montserrat {
+  font-family: var(--font-sans);
+}
+
+.section-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--accent);
+}
+
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  color: #09090b;
+  margin-top: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .section-title {
+    font-size: 2.5rem;
+  }
+}
+
+.section-title-on-dark {
+  color: #fff;
+}
+
+.section-copy {
+  font-size: 0.875rem;
+  line-height: 1.75;
+  color: #52525b;
+}
+
+.section-copy-on-dark {
+  color: #a1a1aa;
+}
+
+.cta-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.625rem;
+  border-radius: 9999px;
+  background: var(--accent);
+  padding: 0.875rem 1.75rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #fff;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.cta-button:hover {
+  background: var(--accent-hover);
+}
+
+.cta-button:active {
+  transform: scale(0.97);
+}
+
+/* Estancia-style Visual Symphony coverflow */
+.visual-symphony {
+  padding-top: 0.5rem;
+  padding-bottom: 0.5rem;
+}
+
+.visual-symphony-swiper {
+  width: 100%;
+  padding-top: 1.25rem !important;
+  padding-bottom: 2.5rem !important;
+}
+
+.visual-symphony-swiper .swiper-slide {
+  transition: transform 0.4s ease;
+}
+
+.visual-symphony-swiper .swiper-slide:not(.swiper-slide-active) {
+  opacity: 0.92;
+}
